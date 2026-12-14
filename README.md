@@ -1,4 +1,4 @@
-# Hi, I'm Suman Reddy!
+# Hi, I'm Suman!
 
 AI Product Consultant and Independent Builder with 12+ years across Dream11, BookMyShow, and Glance.
 
