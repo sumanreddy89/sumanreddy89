@@ -23,7 +23,7 @@ I work at the intersection of product strategy and applied AI advising founders 
 - **[pm-interview-playbook](https://github.com/sumanreddy89/pm-interview-playbook)** — open-source PM interview frameworks and a Claude coaching skill
   - *Evidence:* all 13 scoring checks passed on 22 Nov 2026, with one run per case. Not yet externally validated against human interviewers' scores.
 - **[Mood Crumbs](https://github.com/sumanreddy89/moodcrumbs)** — a daily five-question personality quiz at [moodcrumbs.com](https://moodcrumbs.com), with streaks and a shareable weekly recap card
-  - *Evidence:* the pass mark was set before launch: 20% of first-time players finishing the quiz on 3 or more days within four weeks. No verdict until 100 of them have had their four weeks. Not yet externally validated.
+  - *Evidence:* none yet. Return tracking is built but not yet connected to a database, so nothing is measured. Not yet externally validated.
 - **[SplitFair](https://github.com/sumanreddy89/fair-bill-split-flow)** — AI reads a photo of the bill, you assign who had what, and plain code works out each share
   - *Evidence:* 7 automated tests cover the split, including that shares add up to the cent. How accurately it reads receipts isn't measured. Not yet externally validated.
 
